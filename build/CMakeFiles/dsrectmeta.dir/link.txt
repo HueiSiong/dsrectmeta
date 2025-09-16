@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG -shared  -o libgstdsrectmeta.so CMakeFiles/dsrectmeta.dir/src/dsrectmeta.cpp.o CMakeFiles/dsrectmeta.dir/src/plugin.cpp.o   -L/opt/nvidia/deepstream/deepstream-7.1/lib  -Wl,-rpath,/opt/nvidia/deepstream/deepstream-7.1/lib -lgstvideo-1.0 -lgstbase-1.0 -lgstreamer-1.0 -lgobject-2.0 -lglib-2.0 -lnvds_meta -lnvbufsurface -ldl 

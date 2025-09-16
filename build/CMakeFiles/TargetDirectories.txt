@@ -1,0 +1,3 @@
+/home/nvidia/vision/dsrectmeta/build/CMakeFiles/dsrectmeta.dir
+/home/nvidia/vision/dsrectmeta/build/CMakeFiles/edit_cache.dir
+/home/nvidia/vision/dsrectmeta/build/CMakeFiles/rebuild_cache.dir
